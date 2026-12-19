@@ -11,14 +11,14 @@
 <!-- <a href="https://grit.hr"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=3500&pause=1000&color=2F81F7&center=false&vCenter=true&width=800&lines=Structural+Engineering+%26+Dynamics+%C2%B7+Earthquake+Engineering+%C2%B7+Engineering+Seismology;Seismic+Risk+%C2%B7+Loss+Assessment+%C2%B7+Functional+Recovery;Structural+Reliability+%C2%B7+Sensitivity+%26+Optimisation+%C2%B7+Structural+Safety;R%26D+%C2%B7+Machine+Learning+%C2%B7+High-Throughput+Computing+%C2%B7+OpenSees+%C2%B7+Python" alt="Research topics"/></a> -->
 
 ### 💬 Contact
-[![Linkedin](https://img.shields.io/badge/-LinkedIn-blue?style=flat-square&logo=Linkedin&logoColor=white)](https://www.linkedin.com/in/mgrubisic/)
 [![Gmail](https://img.shields.io/badge/-Email-c14438?style=flat-square&logo=Gmail&logoColor=white)](mailto:marin.grubisic@gfos.hr)
+[![Linkedin](https://img.shields.io/badge/-LinkedIn-blue?style=flat-square&logo=Linkedin&logoColor=white)](https://www.linkedin.com/in/mgrubisic/)
 [![X](https://img.shields.io/badge/X-%231DA1F2.svg?style=flat-square&logo=X&logoColor=white)](https://x.com/mgrubisic)
 
 ### 📜 Research
+[![Google Scholar](https://img.shields.io/badge/-Google%20Scholar-4285F4?style=flat-square&logo=google-scholar&logoColor=white)](https://scholar.google.com/citations?user=-L_1tXgAAAAJ&hl=en)
 [![Orcid](https://img.shields.io/badge/-Orcid-white?style=flat-square&labelColor=white&logo=orcid&logoColor=green)](https://orcid.org/0000-0001-8674-0082)
 [![Researchgate](https://img.shields.io/badge/-ResearchGate-green?style=flat-square&labelColor=green&logo=researchgate&logoColor=white)](https://www.researchgate.net/profile/Marin-Grubisic)
-[![Google Scholar](https://img.shields.io/badge/-Google%20Scholar-4285F4?style=flat-square&logo=google-scholar&logoColor=white)](https://scholar.google.com/citations?user=-L_1tXgAAAAJ&hl=en)
 
 
 ## 📊 GitHub Stats
@@ -38,3 +38,5 @@
 <a href="http://paypal.me/grubisicmarin" title="PayPal">
   <img src="https://raw.githubusercontent.com/aha999/DonateButtons/master/Paypal.png" alt="homepage" width="20%" height="20%" />
 </a> -->
+
+![](https://komarev.com/ghpvc/?username=mgrubisic&style=flat-square)
