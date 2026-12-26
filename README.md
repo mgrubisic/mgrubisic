@@ -23,8 +23,6 @@
 
 ## 📊 GitHub Stats
 
-<img src="https://skillicons.dev/icons?i=py,cpp,matlab,latex,pytorch,tensorflow,sklearn,linux,git,julia,rust,kotlin,fortran,cmake,github,docker,bash,powershell&perline=20" width="1000" alt="Skills"/>
-
 <!-- ![](https://github-stats-extended.vercel.app/api?username=mgrubisic&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>   -->
 <!-- ![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mgrubisic&theme=react&card_width=450&hide_border=true)<br/>  <!-- github-readme-streak-stats-nine-lilac.vercel.app     github-readme-stats-sooty-two-80.vercel.app  -->  
 <!-- ![](https://streak-stats.demolab.com/?user=mgrubisic&theme=react&card_width=450&hide_border=true)<br/>  -->
@@ -42,5 +40,7 @@
 <a href="http://paypal.me/grubisicmarin" title="PayPal">
   <img src="https://raw.githubusercontent.com/aha999/DonateButtons/master/Paypal.png" alt="homepage" width="20%" height="20%" />
 </a> -->
+
+<img src="https://skillicons.dev/icons?i=py,cpp,matlab,latex,pytorch,tensorflow,sklearn,linux,git,julia,rust,kotlin,fortran,cmake,github,docker,bash,powershell&perline=20" width="1000" alt="Skills"/>
 
 ![](https://komarev.com/ghpvc/?username=mgrubisic&style=flat-square)
