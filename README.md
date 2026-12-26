@@ -25,7 +25,8 @@
 <!-- ![](https://github-stats-extended.vercel.app/api?username=mgrubisic&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>   -->
 <!-- ![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mgrubisic&theme=react&card_width=450&hide_border=true)<br/>  <!-- github-readme-streak-stats-nine-lilac.vercel.app     github-readme-stats-sooty-two-80.vercel.app  -->  
 <!-- ![](https://streak-stats.demolab.com/?user=mgrubisic&theme=react&card_width=450&hide_border=true)<br/>  -->
-![](https://github-readme-streak-stats-nine-lilac.vercel.app/?user=mgrubisic&hide_border=false&theme=react&card_width=450&hide_border=true)<br/>
+<!-- Backup: ![](https://github-readme-streak-stats-nine-lilac.vercel.app/?user=mgrubisic&hide_border=false&theme=react&card_width=450&hide_border=true)<br/> -->
+![](https://streak-stats.demolab.com/?user=mgrubisic&theme=react&card_width=450&hide_border=true)<br/>
 ![](https://github-stats-extended.vercel.app/api?username=mgrubisic&include_all_commits=true&count_private=false&show_icons=true&theme=react&hide_border=true&card_width=450)<br/>
 ![](https://github-stats-extended.vercel.app/api/top-langs/?username=mgrubisic&layout=compact&theme=react&card_width=450&hide_border=true)<br/>
 <!-- ![](https://github-readme-stats-sooty-two-80.vercel.app/api/top-langs/?username=mgrubisic&hide_border=false&layout=compact&theme=react)  -->
