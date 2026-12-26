@@ -9,7 +9,6 @@
 <a href="https://grit.hr"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=3500&pause=1000&color=2F81F7&center=false&vCenter=true&width=800&lines=Structural+%26+Earthquake+Engineering+%C2%B7+Engineering+Seismology+%C2%B7+Signal+Processing;Performance-Based+Design+%C2%B7+Seismic+Risk+%26+Loss+Assessment+%C2%B7+Functional+Recovery;Structural+Reliability+%C2%B7+Design+Optimisation+%C2%B7+Experimental+Mechanics;Scientific+Computing+%C2%B7+Machine+Learning+%C2%B7+High-Throughput+Computing" alt="Research topics"/></a>
 
 <!-- <a href="https://grit.hr"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=3500&pause=1000&color=2F81F7&center=false&vCenter=true&width=800&lines=Structural+Engineering+%26+Dynamics+%C2%B7+Earthquake+Engineering+%C2%B7+Engineering+Seismology;Seismic+Risk+%C2%B7+Loss+Assessment+%C2%B7+Functional+Recovery;Structural+Reliability+%C2%B7+Sensitivity+%26+Optimisation+%C2%B7+Structural+Safety;R%26D+%C2%B7+Machine+Learning+%C2%B7+High-Throughput+Computing+%C2%B7+OpenSees+%C2%B7+Python" alt="Research topics"/></a> -->
-<img src="https://skillicons.dev/icons?i=py,cpp,matlab,latex,linux,git,vscode,rust,julia,cmake,github,docker,bash,powershell,pytorch,tensorflow,sklearn&perline=19" width="900" alt="Skills"/>
 
 ### 💬 Contact
 [![Gmail](https://img.shields.io/badge/-Email-c14438?style=flat-square&logo=Gmail&logoColor=white)](mailto:marin.grubisic@gfos.hr)
@@ -23,6 +22,9 @@
 
 
 ## 📊 GitHub Stats
+
+<img src="https://skillicons.dev/icons?i=py,cpp,matlab,latex,linux,git,vscode,rust,julia,cmake,github,docker,bash,powershell,pytorch,tensorflow,sklearn&perline=19" width="1000" alt="Skills"/>
+
 <!-- ![](https://github-stats-extended.vercel.app/api?username=mgrubisic&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>   -->
 <!-- ![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mgrubisic&theme=react&card_width=450&hide_border=true)<br/>  <!-- github-readme-streak-stats-nine-lilac.vercel.app     github-readme-stats-sooty-two-80.vercel.app  -->  
 <!-- ![](https://streak-stats.demolab.com/?user=mgrubisic&theme=react&card_width=450&hide_border=true)<br/>  -->
